@@ -1,0 +1,10 @@
+**
+!proyecto/
+!proyecto/evaluacion05/
+!proyecto/evaluacion05/*.py
+!proyecto/evaluacion05/requirements.txt
+!semana11/
+!semana11/dominio.py
+!semana11/servidor_grpc.py
+!semana11/servicio_pb2.py
+!semana11/servicio_pb2_grpc.py
